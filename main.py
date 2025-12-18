@@ -69,7 +69,7 @@ def main(input_file, output_file):
     df = load_data(input_file)
     potential_duplicates = find_potential_duplicates(df)
     save_data(potential_duplicates, output_file)
-
+adakndada 
 if __name__ == "__main__":
     input_file = "contacts.xlsx"
     output_file = "potential_duplicates.xlsx"
